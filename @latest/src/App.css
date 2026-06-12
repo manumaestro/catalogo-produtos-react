@@ -1,0 +1,108 @@
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container {
+  padding: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.container h1 {
+  text-align: center;
+  color: #c2185b;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.botoesFiltro {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.botoesFiltro button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background-color: #fce4ec;
+  color: #c2185b;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 4px rgba(194, 24, 91, 0.08);
+}
+
+.botoesFiltro button:hover {
+  background-color: #f8bbd0;
+  transform: scale(1.05);
+}
+
+.botaoAtivo {
+  background-color: #c2185b !important;
+  color: white !important;
+  box-shadow: 0 4px 8px rgba(194, 24, 91, 0.25) !important;
+}
+
+.avisoCategoria {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #880e4f;
+  font-size: 1.1rem;
+}
+
+.gradeProdutos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #f8bbd0;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(194, 24, 91, 0.04);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 0.4s ease forwards;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(194, 24, 91, 0.12);
+}
+
+.card h3 {
+  color: #880e4f;
+  font-size: 1.2rem;
+}
+
+.badge {
+  align-self: flex-start;
+  background-color: #fce4ec;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  color: #c2185b;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.preco {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #e91e63;
+  margin-top: auto;
+  padding-top: 15px;
+}
